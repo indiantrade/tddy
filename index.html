@@ -1,157 +1,258 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>𝑺𝑻𝑶𝑪𝑲 𝑨𝑫𝑽𝑰𝑺𝑶𝑹 𝑮𝑹𝑶𝑼𝑷 ™ | Market Learning Community</title>
-<meta name="description" content="A free Telegram learning community for stock market basics, chart reading and risk management. Education only. No profit guarantees.">
-<meta name="theme-color" content="#fff4d6">
-<meta name="robots" content="noindex,nofollow,noarchive">
-<meta name="referrer" content="no-referrer">
-<link rel="preconnect" href="https://iili.io">
-<link rel="preload" as="image" href="https://iili.io/oq0wQJn.jpg" fetchpriority="high">
-<style>
-:root{--bg:#fff4d6;--ink:#14213d;--coral:#ff5a4f;--sun:#ffc933;--mint:#2ec4a6;--white:#fff;--soft:#4a5570}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5;min-height:100vh;display:flex;flex-direction:column;
-background-image:radial-gradient(var(--ink) 1px,transparent 1.4px);background-size:22px 22px;background-position:0 0}
-body::before{content:"";position:fixed;inset:0;background:var(--bg);opacity:.93;z-index:-1}
-button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-decoration:underline;font-weight:700}
-:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
-main{width:100%;max-width:460px;margin:0 auto;padding:24px 16px 8px;flex-grow:1}
-.hero{background:var(--white);border:3px solid var(--ink);border-radius:20px;box-shadow:6px 6px 0 var(--ink);padding:22px 18px 20px;text-align:center;margin-bottom:22px}
-.hero img{width:96px;height:96px;border-radius:22px;object-fit:cover;border:3px solid var(--ink);box-shadow:4px 4px 0 var(--coral);background:var(--sun);display:block;margin:0 auto 16px}
-.pill{display:inline-block;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.6px;background:var(--mint);color:var(--ink);border:2px solid var(--ink);padding:4px 12px;border-radius:999px;margin-bottom:12px;transform:rotate(-2deg)}
-h1{font-size:25px;line-height:1.2;word-break:break-word}
-h1 mark{background:var(--sun);color:var(--ink);padding:0 6px;border-radius:6px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-.lead{font-size:14.5px;color:var(--soft);margin-top:12px}
-.cta{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:16px 20px;background:var(--coral);color:#fff;font-weight:900;font-size:18px;border:3px solid var(--ink);border-radius:16px;text-decoration:none;box-shadow:5px 5px 0 var(--ink);transition:transform .1s,box-shadow .1s;margin-top:18px}
-.cta{position:relative;overflow:hidden;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:manipulation}
-.cta::after{content:"";position:absolute;left:0;top:0;bottom:0;width:calc(var(--p,0)*100%);background:rgba(20,33,61,.28);pointer-events:none}
-.cta>*{position:relative;z-index:1}
-.cta.wait{opacity:.55;pointer-events:none;filter:grayscale(.3)}
-.hp{position:absolute;left:-9999px;top:-9999px;width:1px;height:1px;overflow:hidden}
-.cta:active{transform:translate(4px,4px);box-shadow:1px 1px 0 var(--ink)}
-.cta svg{width:24px;height:24px;fill:#fff;flex-shrink:0}
-.sub{font-size:12px;color:var(--soft);margin:10px 0 0;text-align:center;font-weight:600}
-h2{font-size:19px;margin-bottom:12px;display:inline-block;background:var(--ink);color:var(--sun);padding:4px 12px;border-radius:8px;transform:rotate(-1deg)}
-section{margin-bottom:26px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.box{background:var(--white);border:3px solid var(--ink);border-radius:16px;padding:14px;font-size:13.5px;box-shadow:4px 4px 0 var(--ink)}
-.box:nth-child(1){background:#ffe3df}
-.box:nth-child(2){background:#fff0bd}
-.box:nth-child(3){background:#d5f4ec}
-.box:nth-child(4){background:#e2e8ff}
-.box b{display:block;font-size:15px;margin-bottom:4px}
-.box span{color:var(--soft)}
-.steps{list-style:none}
-.steps li{display:flex;gap:12px;align-items:center;background:var(--white);border:3px solid var(--ink);border-radius:14px;padding:12px 14px;margin-bottom:10px;font-size:14px;box-shadow:4px 4px 0 var(--ink)}
-.steps em{flex-shrink:0;width:30px;height:30px;border-radius:50%;background:var(--sun);border:2px solid var(--ink);color:var(--ink);font-style:normal;font-weight:900;font-size:14px;display:flex;align-items:center;justify-content:center}
-.risk{background:#fff;border:3px dashed var(--ink);border-radius:16px;padding:16px}
-.risk h2{font-size:15px;margin-bottom:8px;background:var(--coral);color:#fff}
-.risk p{font-size:12.5px;color:var(--ink);line-height:1.6}
-footer{width:100%;max-width:460px;margin:0 auto;padding:18px 16px 28px;font-size:11px;color:var(--soft)}
-footer p{line-height:1.6;margin-bottom:10px}
-.lk{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:10px;font-size:12px}
-.m{position:fixed;inset:0;background:rgba(20,33,61,.65);z-index:10;display:none;align-items:center;justify-content:center;padding:16px}
-.m.o{display:flex}
-.m>div{background:var(--white);border:3px solid var(--ink);box-shadow:6px 6px 0 var(--ink);border-radius:16px;max-width:420px;width:100%;max-height:85vh;overflow:auto;padding:20px}
-.m h3{display:flex;justify-content:space-between;font-size:17px;border-bottom:3px solid var(--ink);padding-bottom:8px;margin-bottom:12px}
-.m h3 button{text-decoration:none;font-size:18px}
-.m p{font-size:13px;color:var(--soft);margin-bottom:8px}
-@media(max-width:360px){h1{font-size:22px}.grid{grid-template-columns:1fr}}
-</style>
-<!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '984518301047649');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=984518301047649&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>TRADE WITH SUDARSHAN | Market Literacy &amp; Chart Study</title>
+    <meta name="description" content="Join TRADE WITH SUDARSHAN on Telegram for free daily market literacy, chart structure breakdowns, risk-to-reward discipline, and trading mindset lessons.">
+
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    colors: {
+                        ivory: '#FAF9F6',
+                        stoneborder: '#E5E2DC',
+                        ink: {
+                            900: '#14171A',
+                            600: '#4A525A',
+                            500: '#6B7280',
+                        },
+                        forest: {
+                            50: '#F1F7F4',
+                            100: '#DCECE3',
+                            700: '#1E5631',
+                            800: '#164225',
+                        },
+                        terracotta: {
+                            50: '#FDF5F2',
+                            600: '#C25934',
+                        },
+                        tgblue: {
+                            DEFAULT: '#0088CC',
+                            dark: '#0073AD',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Ensure zero horizontal overflow and responsive mobile tap feedback */
+        html, body {
+            max-width: 100%;
+            overflow-x: hidden;
+            background-color: #FAF9F6;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .editorial-paper {
+            background-color: #FAF9F6;
+            background-image: radial-gradient(#D8D3C8 0.75px, transparent 0.75px);
+            background-size: 20px 20px;
+        }
+        .cta-press {
+            box-shadow: 0 10px 24px -6px rgba(0, 136, 204, 0.35), 0 2px 6px -1px rgba(0, 136, 204, 0.2);
+            transition: transform 0.16s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.16s ease, box-shadow 0.16s ease;
+        }
+        .cta-press:active {
+            transform: scale(0.975);
+            box-shadow: 0 4px 12px -4px rgba(0, 136, 204, 0.3);
+        }
+    </style>
 </head>
-<body>
+<body class="editorial-paper text-ink-900 font-sans antialiased selection:bg-forest-700 selection:text-white flex flex-col min-h-[100dvh]">
 
-<main>
-<div class="hero">
-<img src="https://iili.io/oq0wQJn.jpg" width="96" height="96" fetchpriority="high" decoding="async" alt="Stock Advisor Group logo" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Crect width=%22100%22 height=%22100%22 fill=%22%23ffc933%22/%3E%3Ctext x=%2250%22 y=%2262%22 font-size=%2234%22 font-weight=%22bold%22 fill=%22%2314213d%22 text-anchor=%22middle%22 font-family=%22Arial%22%3ESAG%3C/text%3E%3C/svg%3E'">
-<div class="pill">Free learning community</div>
-<h1><mark>𝑺𝑻𝑶𝑪𝑲 𝑨𝑫𝑽𝑰𝑺𝑶𝑹 𝑮𝑹𝑶𝑼𝑷 ™</mark></h1>
-<p class="lead">Simple lessons on stock market basics, charts and risk control, shared step by step on Telegram.</p>
-<a id="go" class="cta" href="https://t.me/+9sdPe4imqLQyNTg1" target="_blank" rel="noopener noreferrer">
-<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.8 15.6l-.4 4.2c.6 0 .9-.3 1.2-.6l2.9-2.7 6 4.4c1.1.6 1.9.3 2.2-1l4-18.7c.4-1.6-.6-2.3-1.7-1.9L1.4 9.4c-1.6.6-1.6 1.5-.3 1.9l6.1 1.9L21.4 5c.7-.4 1.3-.2.8.3z" transform="scale(.9)"/></svg>
-<span id="gl">Join on Telegram</span>
-</a>
-<p class="sub" id="hint">Opens the Telegram app. Free to join.</p>
-</div>
+    <!-- Top Swiss-Journal Edition Bar -->
+    <header class="w-full bg-white/95 backdrop-blur-sm border-b border-stoneborder py-2.5 px-4">
+        <div class="max-w-[440px] mx-auto flex items-center justify-between text-[11px] font-semibold tracking-wider uppercase text-ink-600">
+            <span class="flex items-center gap-1.5 text-forest-700">
+                <span class="w-2 h-2 rounded-full bg-forest-700 inline-block"></span>
+                Open Learning Desk
+            </span>
+            <span>Free Access &bull; India</span>
+        </div>
+    </header>
 
-<section>
-<h2>Inside the community</h2>
-<div class="grid">
-<div class="box"><b>Basics</b><span>Key terms explained in easy words</span></div>
-<div class="box"><b>Charts</b><span>Candlesticks, trends and support levels</span></div>
-<div class="box"><b>Risk</b><span>Capital protection and discipline ideas</span></div>
-<div class="box"><b>News</b><span>Market updates made simple</span></div>
-</div>
-</section>
+    <!-- Main Mobile-First Editorial Container (max-w-440px) -->
+    <main class="flex-grow w-full max-w-[440px] mx-auto px-4 pt-5 pb-8 flex flex-col justify-start">
 
-<section>
-<h2>How it works</h2>
-<ul class="steps">
-<li><em>1</em><span>Tap the join button to open Telegram.</span></li>
-<li><em>2</em><span>Read the pinned lessons to learn the basics.</span></li>
-<li><em>3</em><span>Practice on your own and ask learning questions.</span></li>
-</ul>
-</section>
+        <!-- Hero Profile & Primary Action Card -->
+        <section class="bg-white border border-stoneborder rounded-[28px] p-6 shadow-[0_8px_30px_rgb(20,23,26,0.04)] text-center relative">
+            
+            <!-- Editorial Category Pill -->
+            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-forest-50 border border-forest-100 text-forest-700 text-[11px] font-semibold tracking-wide mb-4">
+                <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+                </svg>
+                <span>Market Literacy &amp; Chart Study</span>
+            </div>
 
-<section class="risk">
-<h2>Risk disclosure</h2>
-<p>Trading and investing in the stock market involves risk, and you can lose money. All content is for educational purposes only. It is not investment advice, and no profits or returns are promised or guaranteed. Past performance does not indicate future results. We do not manage anyone's money, and we never ask for your bank, demat or login details. Do your own research or consult a SEBI-registered advisor before making any financial decision.</p>
-</section>
-</main>
+            <!-- Circular Avatar with Clean 'TS' Fallback -->
+            <div class="relative mx-auto w-24 h-24 mb-4">
+                <div class="w-full h-full rounded-full p-1 bg-ivory border-2 border-forest-700/20 shadow-sm">
+                    <div class="w-full h-full rounded-full overflow-hidden bg-forest-50 flex items-center justify-center relative">
+                        <img 
+                            src="https://iili.io/onjAdqF.jpg" 
+                            alt="TRADE WITH SUDARSHAN" 
+                            class="w-full h-full object-cover"
+                            onerror="this.style.display='none'; document.getElementById('avatar-fallback').classList.remove('hidden');"
+                        >
+                        <div id="avatar-fallback" class="hidden w-full h-full flex items-center justify-center bg-forest-700 text-white font-display font-extrabold text-2xl tracking-wider">
+                            TS
+                        </div>
+                    </div>
+                </div>
+                <!-- Verified Educational Channel Stamp -->
+                <span class="absolute bottom-0.5 right-0.5 w-7 h-7 rounded-full bg-forest-700 text-white border-2 border-white flex items-center justify-center shadow-sm" title="Official Channel">
+                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.8" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"></path>
+                    </svg>
+                </span>
+            </div>
 
-<footer>
-<p><strong>Disclaimer:</strong> This is an independent page and is not affiliated with, endorsed by, or sponsored by Meta Platforms, Inc., Facebook, Instagram or Telegram. The channel owner is not a SEBI-registered investment advisor or research analyst unless stated inside the channel.</p>
-<div class="lk">
-<button onclick="o('pm')">Privacy Policy</button>
-<button onclick="o('tm')">Terms of Use</button>
-<button onclick="o('cm')">Contact</button>
-</div>
-<p>© 2026 𝑺𝑻𝑶𝑪𝑲 𝑨𝑫𝑽𝑰𝑺𝑶𝑹 𝑮𝑹𝑶𝑼𝑷 ™. All rights reserved.</p>
-</footer>
+            <!-- Channel Heading -->
+            <h1 class="font-display text-[22px] sm:text-2xl font-extrabold text-ink-900 tracking-tight leading-tight mb-2">
+                TRADE WITH SUDARSHAN
+            </h1>
 
-<div id="pm" class="m"><div><h3>Privacy Policy<button onclick="c('pm')" aria-label="Close">✕</button></h3>
-<p>This page uses the Meta Pixel to measure the performance of our ads. Meta may collect technical data such as your IP address, browser type and page views, and may use cookies, as described in Meta&rsquo;s own privacy policy. We do not collect your name, phone number, email or any financial information on this page, and we do not sell personal information.</p>
-<p>When you tap the join button, you are taken to Telegram. Telegram's own privacy policy applies to anything you do there.</p>
-<p>This page may be hosted by a third-party provider that keeps standard server logs.</p></div></div>
-<div id="tm" class="m"><div><h3>Terms of Use<button onclick="c('tm')" aria-label="Close">✕</button></h3>
-<p>By using this page you agree that all content is for general education only and is not financial, investment or legal advice.</p>
-<p>Trading involves risk of loss. You are solely responsible for your own decisions. We make no guarantee of profit or performance.</p>
-<p>Joining the channel is voluntary, and you can leave at any time.</p></div></div>
-<div id="cm" class="m"><div><h3>Contact<button onclick="c('cm')" aria-label="Close">✕</button></h3>
-<p>For questions, message the channel admin inside the Telegram channel after joining.</p></div></div>
+            <!-- Fresh, Punchy Educational Subheadline -->
+            <p class="text-[13.5px] text-ink-600 leading-relaxed mb-5 px-1">
+                Decode market structure step by step. Practical notes on index price behavior, risk discipline, and calm execution—built for everyday Indian learners.
+            </p>
 
-<script>
-function o(x){document.getElementById(x).classList.add('o')}
-function c(x){document.getElementById(x).classList.remove('o')}
-(function(){
-var b=document.getElementById('go'),t0=Date.now(),lock=false,n=0;
-// normal tap/click opens Telegram; only scripted clicks, instant double-taps and repeats are ignored
-b.addEventListener('click',function(e){
-if(!e.isTrusted||lock||n>=3||Date.now()-t0<600){e.preventDefault();return}
-n++;lock=true;setTimeout(function(){lock=false},3000);
-});
-['auxclick','contextmenu','dragstart'].forEach(function(k){b.addEventListener(k,function(e){e.preventDefault()})});
-})();
-</script>
+            <!-- Compact Key Metrics Strip -->
+            <div class="grid grid-cols-3 divide-x divide-stoneborder bg-ivory border border-stoneborder rounded-2xl py-2.5 px-1 mb-5">
+                <div class="px-2">
+                    <p class="font-display font-bold text-xs text-ink-900">100% Free</p>
+                    <p class="text-[10px] text-ink-500 mt-0.5">Open Channel</p>
+                </div>
+                <div class="px-2">
+                    <p class="font-display font-bold text-xs text-forest-700">Daily Notes</p>
+                    <p class="text-[10px] text-ink-500 mt-0.5">Chart Breakdown</p>
+                </div>
+                <div class="px-2">
+                    <p class="font-display font-bold text-xs text-ink-900">No Tips</p>
+                    <p class="text-[10px] text-ink-500 mt-0.5">Pure Learning</p>
+                </div>
+            </div>
+
+            <!-- Single Primary Telegram CTA Button -->
+            <a 
+                href="https://t.me/+at2s3N7v7-IxZmFl"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="cta-press w-full min-h-[54px] py-3.5 px-5 rounded-2xl bg-tgblue hover:bg-tgblue-dark text-white font-display font-bold text-[15px] tracking-wide flex items-center justify-center gap-2.5 select-none"
+            >
+                <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                </svg>
+                <span>Join Free Telegram Channel</span>
+            </a>
+
+            <p class="mt-3 text-[11px] text-ink-500">
+                Opens directly in Telegram &bull; Zero membership charges
+            </p>
+        </section>
+
+        <!-- Editorial Syllabus / What You Will Explore -->
+        <section class="mt-6" aria-label="Learning Pillars">
+            <div class="flex items-center justify-between px-1 mb-3">
+                <h2 class="font-display text-xs font-bold uppercase tracking-widest text-ink-600">
+                    Inside The Study Desk
+                </h2>
+                <span class="text-[11px] font-medium text-forest-700">3 Core Pillars</span>
+            </div>
+
+            <div class="space-y-2.5">
+                <!-- Pillar 01 -->
+                <article class="bg-white border border-stoneborder rounded-2xl p-4 flex items-start gap-3.5 shadow-[0_2px_10px_rgb(20,23,26,0.02)]">
+                    <span class="font-display text-xs font-extrabold text-forest-700 bg-forest-50 border border-forest-100 rounded-xl w-9 h-9 flex items-center justify-center shrink-0">
+                        01
+                    </span>
+                    <div>
+                        <h3 class="font-display text-[13.5px] font-bold text-ink-900 leading-snug">
+                            Chart Structure &amp; Key Zones
+                        </h3>
+                        <p class="text-xs text-ink-600 leading-relaxed mt-1">
+                            How to map clean demand-supply areas, trend shifts, and multi-timeframe context without indicator clutter.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Pillar 02 -->
+                <article class="bg-white border border-stoneborder rounded-2xl p-4 flex items-start gap-3.5 shadow-[0_2px_10px_rgb(20,23,26,0.02)]">
+                    <span class="font-display text-xs font-extrabold text-terracotta-600 bg-terracotta-50 border border-terracotta-600/15 rounded-xl w-9 h-9 flex items-center justify-center shrink-0">
+                        02
+                    </span>
+                    <div>
+                        <h3 class="font-display text-[13.5px] font-bold text-ink-900 leading-snug">
+                            Risk-to-Reward &amp; Capital Rules
+                        </h3>
+                        <p class="text-xs text-ink-600 leading-relaxed mt-1">
+                            Practical frameworks for position sizing, defining invalidation levels first, and protecting capital during drawdown phases.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Pillar 03 -->
+                <article class="bg-white border border-stoneborder rounded-2xl p-4 flex items-start gap-3.5 shadow-[0_2px_10px_rgb(20,23,26,0.02)]">
+                    <span class="font-display text-xs font-extrabold text-tgblue bg-sky-50 border border-sky-200/70 rounded-xl w-9 h-9 flex items-center justify-center shrink-0">
+                        03
+                    </span>
+                    <div>
+                        <h3 class="font-display text-[13.5px] font-bold text-ink-900 leading-snug">
+                            Behavioral Discipline &amp; Journaling
+                        </h3>
+                        <p class="text-xs text-ink-600 leading-relaxed mt-1">
+                            Overcoming impulsive entries, FOMO, and over-trading through post-market case studies and rule-based routines.
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- SEBI & Meta Ads Compliant Educational Disclaimer Footer -->
+    <footer class="w-full bg-white border-t border-stoneborder py-5 px-4 mt-auto">
+        <div class="max-w-[440px] mx-auto space-y-3.5">
+            <div class="bg-ivory border border-stoneborder rounded-2xl p-3.5">
+                <p class="text-[10.5px] text-ink-600 leading-relaxed">
+                    <strong class="text-ink-900 font-semibold">Educational Notice &amp; SEBI Disclosure:</strong> TRADE WITH SUDARSHAN is an independent financial literacy community and is <strong>not</strong> registered with SEBI as an Investment Adviser or Research Analyst. All chart studies, notes, and discussions shared on Telegram are strictly for educational skill-building. We do not provide buy/sell recommendations, advisory calls, portfolio management, or assured returns. Securities market investments carry inherent market risk—always consult a SEBI-registered financial advisor before making investment decisions.
+                </p>
+            </div>
+
+            <div class="flex flex-col items-center justify-center gap-1.5 text-center text-[11px] text-ink-500">
+                <p>&copy; <span id="year"></span> TRADE WITH SUDARSHAN &bull; Educational Use Only</p>
+                <p>
+                    Promoted By 
+                    <a 
+                        href="https://t.me/+3XoqJNLxYHswNTc1" 
+                        target="_blank" 
+                        rel="noopener noreferrer" 
+                        class="text-forest-700 hover:text-forest-800 font-semibold underline decoration-forest-700/40 underline-offset-2 py-0.5 inline-block"
+                    >
+                        AD BUILD AGENCY
+                    </a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
 </body>
+  
 </html>
